@@ -1,0 +1,165 @@
+{
+  "window.zoomLevel": 0.4,
+  "window.menuBarVisibility": "toggle",
+  "window.commandCenter": false,
+
+  // Appearance & Themes
+  "workbench.colorTheme": "Dark Magic Tokyo",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.sideBar.location": "right",
+  "workbench.activityBar.location": "top",
+  "workbench.layoutControl.enabled": false,
+
+  // Editor Font & Typography
+  "editor.fontFamily": "'Cascadia Code', Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontSize": 18,
+  "editor.lineHeight": 1.5,
+  "editor.fontLigatures": "'calt', 'ss01', 'ss02', 'ss03', 'ss04', 'ss05', 'ss06', 'ss19', 'ss20', 'zero', 'onum'",
+  // "editor.fontLigatures": true,
+  // ! if you uncomment this ^^^ line it will give you 'normal' italic and merged symbols
+  // ? if it keeps this commented then it will  give you 'special' italic and merged symbols
+
+  // Terminal
+  // "terminal.integrated.fontFamily": "FiraCode Nerd Font",
+  // "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font, Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji",
+  "terminal.integrated.fontSize": 18,
+  // "terminal.integrated.lineHeight": 1.5,
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.enableMultiLinePasteWarning": false,
+  "terminal.integrated.env.windows": {},
+
+  // Editor Behavior
+  "editor.cursorStyle": "line",
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.formatOnSave": true,
+  "editor.find.cursorMoveOnType": false,
+  "editor.accessibilitySupport": "off",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  // Organize imports on save
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll": "explicit"
+  },
+
+  // Prettier
+  "plugins": ["@trivago/prettier-plugin-sort-imports"],
+  "importOrder": ["^[a-z].*", "^@", "^[./]"],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true,
+
+  // Formatting
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[go]": {
+    "editor.defaultFormatter": "golang.go"
+  },
+  "prettier.tabWidth": 2,
+
+  // Extensions & Plugins
+  "tabnine.experimentalAutoImports": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "colorize.languages": ["html", "css", "javascript"],
+  // "extensions.ignoreRecommendations": true,
+
+  // Custom Dictionary
+  "cSpell.userWords": ["Dhurjoy", "tripdb"],
+
+  // File Management
+  "files.autoSave": "afterDelay",
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+
+  // Language Specific Settings
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always",
+
+  // Security
+  "security.workspace.trust.untrustedFiles": "open",
+
+  // Git
+  "git.openRepositoryInParentFolders": "never",
+  "git.autofetch": true,
+
+  // 'Cascadia Code' font's italic settings
+  // "editor.tokenColorCustomizations": {
+  //     "textMateRules": [
+  //     {
+  //         "scope": [
+  //         "comment",
+  //         "entity.name.type.class", //class names
+  //         "entity.other.attribute-name", //HTML Attributes
+  //         "keyword", //import, export, return…
+  //         "constant", //String, Number, Boolean…, this, super
+  //         "storage.modifier", //static keyword
+  //         "storage.type.class.js", //class keyword
+  //         ],
+  //         "settings": {
+  //         "fontStyle": "italic"
+  //         }
+  //     },
+  //     ]
+  // },
+
+  // Added from HuXn
+  // "breadcrumbs.enabled": false,
+  "reactSnippets.settings.importReactOnTop": false,
+
+  // vscode pets
+  "vscode-pets.theme": "forest",
+  "editor.fontVariations": false,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "[plaintext]": {
+    "editor.defaultFormatter": "lkrms.inifmt"
+  },
+  "workbench.colorCustomizations": {},
+  "explorer.compactFolders": false,
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    "C:\\Users\\User\\AppData\\Local\\Temp\\postman-collections-post-response.instructions.md": true,
+    "C:\\Users\\User\\AppData\\Local\\Temp\\postman-collections-pre-request.instructions.md": true,
+    "C:\\Users\\User\\AppData\\Local\\Temp\\postman-folder-post-response.instructions.md": true,
+    "C:\\Users\\User\\AppData\\Local\\Temp\\postman-folder-pre-request.instructions.md": true,
+    "C:\\Users\\User\\AppData\\Local\\Temp\\postman-http-request-post-response.instructions.md": true,
+    "C:\\Users\\User\\AppData\\Local\\Temp\\postman-http-request-pre-request.instructions.md": true
+  },
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+
+  //? code comment styling
+  "editor.tokenColorCustomizations": {
+    "comments": "#AAAAAA", // gray
+    // "comments": "#B8E3AA", // green
+    // "comments": "#82B1FA", // skyblue
+
+    // You can also change the font style
+    "textMateRules": [
+      {
+        "scope": "comment",
+        "settings": {
+          "foreground": "#5B6770",
+          "fontStyle": "italic"
+        }
+      }
+    ]
+  },
+  "workbench.statusBar.visible": false
+}
