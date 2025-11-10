@@ -36,6 +36,8 @@
   "editor.wordWrap": "on",
   "editor.minimap.enabled": false,
   "editor.formatOnSave": true,
+  "editor.formatOnType": false,
+  "editor.formatOnSaveMode": "file",
   "editor.find.cursorMoveOnType": false,
   "editor.accessibilitySupport": "off",
   "editor.defaultFormatter": "esbenp.prettier-vscode",
@@ -73,16 +75,15 @@
   "prettier.tabWidth": 2,
 
   // Extensions & Plugins
-  "tabnine.experimentalAutoImports": true,
   "liveServer.settings.donotShowInfoMsg": true,
   "colorize.languages": ["html", "css", "javascript"],
   // "extensions.ignoreRecommendations": true,
 
   // Custom Dictionary
-  "cSpell.userWords": ["Dhurjoy", "tripdb"],
+  "cSpell.userWords": ["Dhurjoy", "tripdb", "Agenforce"],
 
   // File Management
-  "files.autoSave": "afterDelay",
+  "files.autoSave": "onFocusChange",
   "explorer.confirmDragAndDrop": false,
   "explorer.confirmDelete": false,
 
@@ -161,5 +162,6 @@
       }
     ]
   },
-  "workbench.statusBar.visible": false
+  "workbench.statusBar.visible": false,
+  "codeium.enableCodeLens": false
 }
